@@ -2,6 +2,8 @@
 
 A lightweight EdgeTX tool for reading and changing VTX settings on Betaflight-based aircraft.
 
+Tested on a Radiomaster GX15 Max.
+
 ## Installation
 
 1. Copy `SCRIPTS/TOOLS/FullSendVTX.lua` to the SD card of your radio.
